@@ -1,0 +1,9 @@
+for debian based systems:
+
+python3 -m venv myenv
+source myenv/bin/activate
+pip install --upgrade pip
+pip install Pillow
+
+for run in other systems:
+pip install -r requirements.txt
